@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextDirex Landing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-white">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-16">
+        <div class="font-bold text-2xl text-blue-600">NextDirex</div>
+
+        <!-- Desktop & Mobile Menu Always Visible -->
+        <div class="flex space-x-4">
+          <a href="#home" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+          <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+          <a href="#services" class="text-gray-700 hover:text-blue-600 transition">Services</a>
+          <a href="#portfolio" class="text-gray-700 hover:text-blue-600 transition">Portfolio</a>
+          <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-16 min-h-screen flex items-center bg-gradient-to-br from-blue-50 via-white to-blue-50">
+    <div class="max-w-7xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-5xl md:text-6xl font-bold text-gray-900 mb-6">
+          Transforming Ideas Into <span class="text-blue-600">Digital Reality</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8">
+          We deliver cutting-edge technology solutions that drive innovation and accelerate business growth.
+        </p>
+        <div class="flex gap-4">
+          <a href="#contact" class="px-8 py-3 bg-blue-600 text-white rounded-lg">Get Started</a>
+          <a href="#portfolio" class="px-8 py-3 border border-blue-600 rounded-lg text-blue-600">View Our Work</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?w=800"
+             class="rounded-2xl shadow-2xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+      <div><div class="text-4xl text-blue-600 font-bold">500+</div>Projects Completed</div>
+      <div><div class="text-4xl text-blue-600 font-bold">250+</div>Happy Clients</div>
+      <div><div class="text-4xl text-blue-600 font-bold">50+</div>Team Members</div>
+      <div><div class="text-4xl text-blue-600 font-bold">15+</div>Years Experience</div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 px-4">
+      <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?w=800"
+           class="rounded-2xl shadow-xl" />
+
+      <div>
+        <h2 class="text-4xl font-bold mb-6">About NextDirex</h2>
+        <p class="text-lg text-gray-600 mb-6">
+          We are a forward-thinking technology company dedicated to delivering innovative solutions.
+        </p>
+        <ul class="space-y-4 text-gray-700">
+          <li class="font-semibold">✓ Expert Team 
+          <p>Highly skilled professionals with decades of combined experience </p>
+        </li>
+          <li class="font-semibold">✓ Innovative Solutions
+            <p>Cutting-edge technology tailored to your unique business needs </p>
+          </li>
+          <li class="font-semibold">✓ Client-Focused
+             <p>Your success is our priority, from concept to completion </p>
+          </li>
+          
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold">Our Services</h2>
+      <p class="text-xl text-gray-600"> Comprehensive technology solutions designed to accelerate your digital transformation
+    </p>
+    </div>
+    <!-- service grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+         <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/546819/pexels-photo-546819.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="Web Development" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Web Development</h3>
+          <p class="text-gray-600 mb-4">
+            Custom web applications built with modern frameworks and best practices
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+      <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/607812/pexels-photo-607812.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="Mobile Solutions" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Mobile Solutions</h3>
+          <p class="text-gray-600 mb-4">
+            Native and cross-platform mobile apps that deliver exceptional user experiences
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+      <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="Cloud Services" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Cloud Services</h3>
+          <p class="text-gray-600 mb-4">
+            Scalable cloud infrastructure and migration services for modern businesses
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+       <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="Data Analytics" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Data Analytics</h3>
+          <p class="text-gray-600 mb-4">
+            Transform data into actionable insights with advanced analytics solutions
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+       <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="Cybersecurity" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Cybersecurity</h3>
+          <p class="text-gray-600 mb-4">
+            Comprehensive security solutions to protect your digital assets
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+         <div class="group bg-white rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden">
+        <div class="h-48 overflow-hidden">
+          <img src="https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=400" 
+               alt="AI Integration" 
+               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+        </div>
+        <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-900 mb-3">AI Integration</h3>
+          <p class="text-gray-600 mb-4">
+            Leverage artificial intelligence to automate and optimize business processes
+          </p>
+          <button class="text-blue-600 font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+            Learn More
+          </button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold">Featured Projects</h2>
+      <p class="text-xl text-gray-600">Showcasing our latest work and success work</p>
+    </div>
+     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/34577/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=600" 
+             alt="E-Commerce Platform" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">Web Development</div>
+            <h3 class="text-2xl font-bold">E-Commerce Platform</h3>
+          </div>
+        </div>
+      </div>
+        <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/4386467/pexels-photo-4386467.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="Healthcare App" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">Mobile Development</div>
+            <h3 class="text-2xl font-bold">Healthcare App</h3>
+          </div>
+        </div>
+      </div>
+            <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="Financial Dashboard" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">Data Analytics</div>
+            <h3 class="text-2xl font-bold">Financial Dashboard</h3>
+          </div>
+        </div>
+      </div>
+        <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/442150/pexels-photo-442150.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="IoT Management System" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">Cloud Services</div>
+            <h3 class="text-2xl font-bold">IoT Management System</h3>
+          </div>
+        </div>
+      </div>
+      <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/8386434/pexels-photo-8386434.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="AI-Powered Chatbot" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">AI Integration</div>
+            <h3 class="text-2xl font-bold">AI-Powered Chatbot</h3>
+          </div>
+        </div>
+      </div>
+      <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+        <img src="https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=600" 
+             alt="Enterprise Security Suite" 
+             class="w-full h-80 object-cover group-hover:scale-110 transition-transform duration-500" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+          <div class="absolute bottom-0 left-0 right-0 p-6 text-white">
+            <div class="text-sm font-semibold text-blue-400 mb-2">Cybersecurity</div>
+            <h3 class="text-2xl font-bold">Enterprise Security Suite</h3>
+          </div>
+        </div>
+      </div>
+
+     </div>
+    </div>
+  </section>
+   <section class="py-20 bg-white">
+ <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+   <div class="text-center mb-16">
+      <h2 class="text-4xl font-bold">Client Testimonials</h2>
+      <p class="text-xl text-gray-600"> Don't just take our word for it - hear what our clients have to say
+    </div> 
+     <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=300" 
+               alt="Sarah Johnson" 
+               class="w-16 h-16 rounded-full object-cover" />
+          <div>
+            <div class="font-bold text-gray-900">Sarah Johnson</div>
+            <div class="text-sm text-gray-600">CEO, TechStart Inc</div>
+          </div>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+          NextDirex transformed our digital presence completely. Their expertise and dedication to our project exceeded all expectations.
+        </p>
+      </div> 
+       <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=300" 
+               alt="Michael Chen" 
+               class="w-16 h-16 rounded-full object-cover" />
+          <div>
+            <div class="font-bold text-gray-900">Michael Chen</div>
+            <div class="text-sm text-gray-600">CTO, Innovation Labs</div>
+          </div>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+        Working with NextDirex was a game-changer for our company. They delivered a solution that perfectly aligned with our vision.
+        </p>
+      </div> 
+       <div class="bg-gray-50 rounded-xl p-8 shadow-md hover:shadow-xl transition-shadow">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=300" 
+               alt="Emily Rodriguez" 
+               class="w-16 h-16 rounded-full object-cover" />
+          <div>
+            <div class="font-bold text-gray-900">Emily Rodriguez</div>
+            <div class="text-sm text-gray-600">Director, Global Solutions</div>
+          </div>
+        </div>
+        <p class="text-gray-700 leading-relaxed">
+         The team's technical expertise and professional approach made our complex project seamless. Highly recommended!
+        </p>
+      </div> 
+ </div>
+   </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gradient-to-br from-blue-600 to-blue-800 text-white">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 px-4">
+      <div>
+        <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+        <p class="text-xl mb-8 text-blue-100"> Ready to start your next project? Contact us today and let's discuss how we can help you achieve your goals.</p>
+        <div>
+         <div class="font-semibold mb-1">Email</div>
+        <div class="text-blue-100">contact@nextdirex.com</div>
+        </div>
+        <br>
+             
+         <div>
+        <div class="font-semibold mb-1">Phone</div>
+        <div class="text-blue-100">+1 (555) 123-4567</div>
+        </div>
+             <br>   
+        <div>
+         <div class="font-semibold mb-1">Address</div>
+        <div class="text-blue-100">123 Innovation Drive<br />San Francisco, CA 94102</div>
+        </div>
+             <br>  
+      </div>
+
+      <form class="bg-white text-gray-900 p-8 rounded-xl space-y-4">
+        <input placeholder="Your Name" class="w-full p-3 border rounded" />
+        <input placeholder="Email" class="w-full p-3 border rounded" />
+        <textarea rows="4" class="w-full p-3 border rounded" placeholder="Message"></textarea>
+        <button class="w-full bg-blue-600 text-white p-3 rounded">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="grid md:grid-cols-4 gap-8 mb-8">
+            <div>
+              <div class="font-bold text-2xl text-white mb-4">NextDirex</div>
+              <p class="text-sm">
+                Transforming businesses through innovative technology solutions.
+              </p>
+            </div>
+            <div>
+              <h3 class="font-semibold text-white mb-4">Services</h3>
+              <ul class="space-y-2 text-sm">
+                <li><a href="#" class="hover:text-white transition">Web Development</a></li>
+                <li><a href="#" class="hover:text-white transition">Mobile Apps</a></li>
+                <li><a href="#" class="hover:text-white transition">Cloud Services</a></li>
+                <li><a href="#" class="hover:text-white transition">AI Integration</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-semibold text-white mb-4">Company</h3>
+              <ul class="space-y-2 text-sm">
+                <li><a href="#" class="hover:text-white transition">About Us</a></li>
+                <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                <li><a href="#" class="hover:text-white transition">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="font-semibold text-white mb-4">Legal</h3>
+              <ul class="space-y-2 text-sm">
+                <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                <li><a href="#" class="hover:text-white transition">Cookie Policy</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="border-t border-gray-800 pt-8 text-sm text-center">
+            <p>&copy; 2024 NextDirex. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+
+</body>
+</html>
